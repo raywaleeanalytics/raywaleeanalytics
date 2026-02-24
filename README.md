@@ -1,7 +1,7 @@
-# 👋 Hi, I’m Ray Walee
+# 👋 Hi, I’m Sahak Pate
 
 📊 **BI & Data Analytics Specialist**  
-📧 **Email:** [raywalee.analytics@gmail.com](mailto:raywalee.analytics@gmail.com)
+📧 **Email:** [sahakpate@gmail.com](mailto:sahakpate@gmail.com)
 
 ---
 
